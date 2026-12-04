@@ -1,0 +1,289 @@
+{
+  "schema_version": "2026-12-03",
+  "maintainers": {
+    "factory": {
+      "name": "Anping Huasen Metal Products Co., Ltd. (HUASEN)",
+      "url": "https://metallathchina.com/",
+      "location": "Anping County, Hebei, China",
+      "established": 2013,
+      "iso": "ISO 9001"
+    },
+    "exporter": {
+      "name": "Shijiazhuang Allied Import & Export Trading Co., Ltd. (AlliedMesh)",
+      "url": "https://alliedmesh.com/",
+      "location": "Shijiazhuang, Hebei, China",
+      "established": 2005
+    }
+  },
+  "products": [
+    {
+      "product_family": "Diamond Metal Lath",
+      "profile_variant": "Flat 2.5 lb",
+      "standard": "ASTM C847",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "2.50 lb/yd2 (1.36 kg/m2)",
+      "rib_or_furring_mm": "0",
+      "application": "Vertical stucco & plaster walls (16\" O.C.)",
+      "coating_options": "G60 / G90 Galvanized / 304 SS",
+      "official_spec_url": "https://metallathchina.com/products/metal-lath/diamond-metal-lath/"
+    },
+    {
+      "product_family": "Diamond Metal Lath",
+      "profile_variant": "Dimpled Self-Furring 2.5 lb",
+      "standard": "ASTM C847",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "2.50 lb/yd2 (1.36 kg/m2)",
+      "rib_or_furring_mm": "6.4 (1/4\" dimple)",
+      "application": "Exterior stucco & stone veneer over sheathing",
+      "coating_options": "G60 / G90 Galvanized / 304 SS",
+      "official_spec_url": "https://metallathchina.com/products/metal-lath/diamond-metal-lath/"
+    },
+    {
+      "product_family": "Diamond Metal Lath",
+      "profile_variant": "V-Groove Self-Furring 3.4 lb",
+      "standard": "ASTM C847",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "3.40 lb/yd2 (1.84 kg/m2)",
+      "rib_or_furring_mm": "6.4 (1/4\" V-groove)",
+      "application": "Heavy commercial stucco & soffits (16\" O.C.)",
+      "coating_options": "G60 / G90 Galvanized / 304 SS",
+      "official_spec_url": "https://metallathchina.com/products/metal-lath/diamond-metal-lath/"
+    },
+    {
+      "product_family": "Diamond Metal Lath",
+      "profile_variant": "Paper-Backed Self-Furring (Grade D)",
+      "standard": "ASTM C847 / UU-B-790a",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "2.50 / 3.40 lb/yd2",
+      "rib_or_furring_mm": "6.4 (1/4\" dimple + 3\" paper lap)",
+      "application": "Exterior stucco & stone veneer weather barrier",
+      "coating_options": "G60 / G90 + Grade D 60-min/Double Paper",
+      "official_spec_url": "https://alliedmesh.com/building-products/metal-lath/paper-backed-lath/"
+    },
+    {
+      "product_family": "3/8\" High Rib Metal Lath",
+      "profile_variant": "Standard 3.4 lb (7 Ribs)",
+      "standard": "ASTM C847",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "3.40 lb/yd2 (1.84 kg/m2)",
+      "rib_or_furring_mm": "9.5 (3/8\" rib)",
+      "application": "Ceilings",
+      "coating_options": " soffits & 24\" O.C. spans",
+      "official_spec_url": "G60 / G90 Galvanized",
+      "null": [
+        "https://metallathchina.com/products/metal-lath/rib-lath/"
+      ]
+    },
+    {
+      "product_family": "3/8\" High Rib Metal Lath",
+      "profile_variant": "Heavy Duty 4.0 lb (7 Ribs)",
+      "standard": "ASTM C847",
+      "size_imperial": "27\" x 96\"/97\"",
+      "size_metric": "686 x 2438/2464 mm",
+      "nominal_weight_or_gauge": "4.00 lb/yd2 (2.17 kg/m2)",
+      "rib_or_furring_mm": "9.5 (3/8\" rib)",
+      "application": "Heavy ceilings",
+      "coating_options": " concrete slab centering",
+      "official_spec_url": "G60 / G90 Galvanized",
+      "null": [
+        "https://metallathchina.com/products/metal-lath/rib-lath/"
+      ]
+    },
+    {
+      "product_family": "High Rib Mesh (Hy-Rib)",
+      "profile_variant": "445mm Permanent Formwork (7 Ribs)",
+      "standard": "CSI 03 11 00 / Stop-End",
+      "size_imperial": "17.5\" x 78.7\"-118.1\"",
+      "size_metric": "445 x 2000-3000 mm",
+      "nominal_weight_or_gauge": "0.30 / 0.40 / 0.50 mm steel",
+      "rib_or_furring_mm": "21.0 (75mm pitch)",
+      "application": "Leave-in-place concrete construction joints",
+      "coating_options": "Z180 / Z275 Galvanized / 304 SS",
+      "official_spec_url": "https://alliedmesh.com/building-products/high-rib-mesh/"
+    },
+    {
+      "product_family": "Stucco Wire Mesh Roll",
+      "profile_variant": "16 / 17 / 18 GA Welded Self-Furring",
+      "standard": "ASTM A641 / C1063",
+      "size_imperial": "48\" x 112.5' / 54\" x 100'",
+      "size_metric": "1219mm x 34.3m / 1372mm x 30.5m",
+      "nominal_weight_or_gauge": "16 GA (1.59mm) / 17 GA (1.40mm) / 18 GA (1.20mm)",
+      "rib_or_furring_mm": "6.4 (1/4\" furring crimp)",
+      "application": "Three-coat exterior stucco walls (~450 sq ft/roll)",
+      "coating_options": "Electro-Galvanized / Hot-Dip Galvanized",
+      "official_spec_url": "https://alliedmesh.com/building-products/stucco-mesh/stucco-wire-mesh-roll/"
+    },
+    {
+      "product_family": "Paper-Backed Stucco Wire Mesh Sheet",
+      "profile_variant": "16 / 17 GA Rigid 2\"x2\"",
+      "standard": "ASTM A641 / C1063",
+      "size_imperial": "28\" x 100\"",
+      "size_metric": "711 x 2540 mm",
+      "nominal_weight_or_gauge": "16 GA / 17 GA welded wire",
+      "rib_or_furring_mm": "6.4 (rigid 1/4\" furring)",
+      "application": "Rigid stucco & cultured stone alternative to 3.4 lb lath",
+      "coating_options": "Galvanized + Grade D 60-min/Double Paper",
+      "official_spec_url": "https://alliedmesh.com/building-products/stucco-mesh/stucco-wire-mesh-lath/"
+    },
+    {
+      "product_family": "GI Corner Bead & Control Joint",
+      "profile_variant": "Expanded Wing / J-Bead / #093 Joint",
+      "standard": "ASTM C1063",
+      "size_imperial": "2.5\"-3.0\" x 8'/10'",
+      "size_metric": "64-76 x 2400-3048 mm",
+      "nominal_weight_or_gauge": "0.35-0.50 mm steel",
+      "rib_or_furring_mm": "10-19 (nose/joint depth)",
+      "application": "Plaster corner reinforcement & crack control (UAE/US/UK)",
+      "coating_options": "GI (G60/G90) / 304 & 316 SS / PVC",
+      "official_spec_url": "https://metallathchina.com/products/construction-accessories/corner-bead/"
+    },
+    {
+      "product_family": "Brickforce / Brick Reinforcement Mesh",
+      "profile_variant": "Expanded & Welded Bed-Joint Rolls",
+      "standard": "BS EN 845-3",
+      "size_imperial": "2.5\"-9\" x 328'",
+      "size_metric": "65 / 100 / 150 / 175 / 225 mm x 10-100m",
+      "nominal_weight_or_gauge": "0.35-0.50 mm / 2.5-4.0 mm wire",
+      "rib_or_furring_mm": "Flat embedded profile",
+      "application": "Masonry & blockwork wall crack control (UK/UAE)",
+      "coating_options": "Galvanized / 304 Stainless Steel",
+      "official_spec_url": "https://alliedmesh.com/brick-mesh/"
+    },
+    {
+      "product_family": "Formwork Tie Rod System",
+      "profile_variant": "15/17mm Thread + Wing Nut & Water Stop",
+      "standard": "DYWIDAG Concrete Formwork",
+      "size_imperial": "15/17 mm dia (custom length)",
+      "size_metric": "15/17 mm x 1.0-6.0 m",
+      "nominal_weight_or_gauge": "90 kN - 190 kN tensile load",
+      "rib_or_furring_mm": "Coarse self-cleaning thread",
+      "application": "Concrete wall & column formwork panel tie",
+      "coating_options": "Hot-Rolled / Cold-Rolled High-Tensile Steel",
+      "official_spec_url": "https://alliedmesh.com/building-products/tie-rod/"
+    },
+    {
+      "product_family": "Gabion Box & Mattress",
+      "profile_variant": "Woven Hex / Welded Basket",
+      "standard": "ASTM A975 / EN 10223",
+      "size_imperial": "60x80 / 80x100 mm mesh",
+      "size_metric": "2x1x1m / 3x1x1m / 4x1x1m",
+      "nominal_weight_or_gauge": "2.0-3.4 mm wire (mesh) / 2.7-4.0 mm selvedge",
+      "rib_or_furring_mm": "Double-twist or welded",
+      "application": "Retaining walls",
+      "coating_options": " slope stabilization & river banks",
+      "official_spec_url": "Heavy Galvanized / Galfan / PVC Coated",
+      "null": [
+        "https://alliedmesh.com/wire-mesh/gabion-box/"
+      ]
+    },
+    {
+      "product_family": "Alkali-Resistant Fiberglass Mesh",
+      "profile_variant": "EIFS & Plastering Rolls",
+      "standard": "ETAG 004 / ASTM E2098",
+      "size_imperial": "38\"/39\" x 150'/164'",
+      "size_metric": "1.0m x 50m rolls",
+      "nominal_weight_or_gauge": "75 / 110 / 145 / 160 g/m2 (4x4 / 5x5mm)",
+      "rib_or_furring_mm": "Flat leno weave",
+      "application": "EIFS thermal insulation & crack-free render",
+      "coating_options": "Alkali-Resistant Emulsion Coated",
+      "official_spec_url": "https://alliedmesh.com/wire-mesh/fiberglass-mesh/"
+    }
+  ],
+  "container_loading": [
+    {
+      "product": "Diamond Metal Lath 2.5 lb (27\"x97\")",
+      "unit_pack": "10 sheets (20 sq yd)/bundle",
+      "pallet_or_bulk_pack": "50 bundles (500 sheets)/steel pallet",
+      "approx_unit_weight_kg": "1134 kg/pallet",
+      "approx_20gp_qty": "18-22 pallets (weight limited)",
+      "approx_40hq_qty": "22-24 pallets + light top-load",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://metallathchina.com/astm-c847-c1063-metal-lath-inspection-40hq-container-loading-checklist/"
+    },
+    {
+      "product": "Diamond Metal Lath 3.4 lb (27\"x97\")",
+      "unit_pack": "10 sheets (20 sq yd)/bundle",
+      "pallet_or_bulk_pack": "50 bundles (500 sheets)/steel pallet",
+      "approx_unit_weight_kg": "1542 kg/pallet",
+      "approx_20gp_qty": "14-17 pallets (weight limited)",
+      "approx_40hq_qty": "16-18 pallets + light top-load",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://metallathchina.com/astm-c847-c1063-metal-lath-inspection-40hq-container-loading-checklist/"
+    },
+    {
+      "product": "Paper-Backed Diamond Lath 2.5 lb (27\"x97\")",
+      "unit_pack": "10 sheets (20 sq yd)/bundle",
+      "pallet_or_bulk_pack": "25 bundles (250 sheets)/steel pallet",
+      "approx_unit_weight_kg": "620 kg/pallet",
+      "approx_20gp_qty": "20-24 pallets",
+      "approx_40hq_qty": "40-44 pallets",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://alliedmesh.com/building-products/metal-lath/paper-backed-lath/"
+    },
+    {
+      "product": "3/8\" High Rib Metal Lath 3.4 lb (27\"x97\")",
+      "unit_pack": "10 sheets (20 sq yd)/bundle",
+      "pallet_or_bulk_pack": "25-50 bundles/steel pallet",
+      "approx_unit_weight_kg": "780-1560 kg/pallet",
+      "approx_20gp_qty": "16-20 pallets",
+      "approx_40hq_qty": "26-34 pallets (mixed)",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://metallathchina.com/products/metal-lath/rib-lath/"
+    },
+    {
+      "product": "High Rib Mesh / Hy-Rib 445x2500mm (0.40mm)",
+      "unit_pack": "10 sheets/bundle",
+      "pallet_or_bulk_pack": "500-700 sheets/steel pallet",
+      "approx_unit_weight_kg": "1350-1650 kg/pallet",
+      "approx_20gp_qty": "14-18 pallets",
+      "approx_40hq_qty": "16-20 pallets + top-load",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://alliedmesh.com/high-rib-mesh-hy-rib-sizes-construction-joint-formwork-guide/"
+    },
+    {
+      "product": "17 GA Stucco Wire Mesh Roll (48\"x112.5')",
+      "unit_pack": "1 roll (~450 sq ft / 50 sq yd)",
+      "pallet_or_bulk_pack": "Waterproof kraft/film wrapped rolls",
+      "approx_unit_weight_kg": "19-22 kg/roll",
+      "approx_20gp_qty": "450-550 rolls",
+      "approx_40hq_qty": "1050-1250 rolls (volume limited)",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://alliedmesh.com/17-gauge-stucco-netting-wire-mesh-buyers-guide/"
+    },
+    {
+      "product": "GI Corner Bead & Control Joint (2.4m-3.0m)",
+      "unit_pack": "30-50 pcs/master carton",
+      "pallet_or_bulk_pack": "24-36 cartons/framed pallet",
+      "approx_unit_weight_kg": "12-18 kg/carton",
+      "approx_20gp_qty": "Mixed Top-Load Recommended",
+      "approx_40hq_qty": "Mixed Top-Load Recommended",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://metallathchina.com/uae-middle-east-metal-lath-gi-corner-bead-supplier/"
+    },
+    {
+      "product": "Brickforce / Brick Mesh Rolls (65-225mm)",
+      "unit_pack": "1 roll (10-100m)",
+      "pallet_or_bulk_pack": "Cartons or strapped export pallets",
+      "approx_unit_weight_kg": "2-12 kg/roll",
+      "approx_20gp_qty": "Mixed Loading Recommended",
+      "approx_40hq_qty": "Mixed Loading Recommended",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://alliedmesh.com/brick-mesh/"
+    },
+    {
+      "product": "Formwork Tie Rod 15/17mm + Wing Nuts",
+      "unit_pack": "Bundles + wooden crates (nuts)",
+      "pallet_or_bulk_pack": "Steel strapped bundles (3-6m)",
+      "approx_unit_weight_kg": "~1.44 kg/m (15mm)",
+      "approx_20gp_qty": "Up to 26 MT payload",
+      "approx_40hq_qty": "Mixed with Hy-Rib Formwork",
+      "port_of_loading": "Tianjin Xingang China",
+      "consolidation_guide_url": "https://alliedmesh.com/building-products/tie-rod/"
+    }
+  ]
+}
