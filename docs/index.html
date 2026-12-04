@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASTM C847 Metal Lath, 445mm Hy-Rib &amp; 20GP/40HQ Container Calculator | HUASEN &amp; AlliedMesh</title>
+  <meta name="description" content="Free interactive engineering calculator for ASTM C847 diamond metal lath, 3/8&quot; high rib lath, 445mm Hy-Rib concrete formwork coverage, bundle/pallet weights, and 20GP/40HQ mixed-container payload planning.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ASTM C847 Metal Lath, Hy-Rib & 20GP/40HQ Container Loading Calculator",
+    "url": "https://alliedmesh.github.io/astm-c847-metal-lath-specs/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "creator": {
+      "@type": "Organization",
+      "name": "HUASEN / AlliedMesh",
+      "url": "https://metallathchina.com/",
+      "sameAs": [
+        "https://alliedmesh.com/",
+        "https://github.com/alliedmesh/astm-c847-metal-lath-specs",
+        "https://www.youtube.com/@alliedmesh"
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root { --navy:#001F54; --accent:#E8590C; --crimson:#C8102E; --bg:#F5F7FA; --card:#FFFFFF; --line:#D5DCE6; --ink:#1F2937; --muted:#526072; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:28px 20px; border-bottom:4px solid var(--accent); }
+    .wrap { max-width:1040px; margin:0 auto; }
+    .eyebrow { font-size:12px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#FDBA74; }
+    h1 { margin:6px 0 10px; font-size:clamp(22px,3.2vw,32px); line-height:1.25; }
+    .sub { margin:0; max-width:780px; color:#D5DCE6; font-size:15px; }
+    .nav-links { margin-top:14px; display:flex; flex-wrap:wrap; gap:10px; font-size:13.5px; }
+    .nav-links a { color:#fff; text-decoration:none; background:rgba(255,255,255,.12); padding:6px 12px; border-radius:4px; }
+    .nav-links a:hover { background:rgba(255,255,255,.22); }
+    main { padding:24px 20px 48px; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+    .tab-btn { border:1px solid var(--line); background:#fff; color:var(--navy); padding:10px 16px; border-radius:6px; font-weight:700; font-size:14px; cursor:pointer; }
+    .tab-btn.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+    .panel { display:none; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:24px; }
+    .panel.active { display:block; }
+    .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+    label { display:block; font-size:13px; font-weight:700; color:var(--navy); margin-bottom:5px; }
+    input, select { width:100%; padding:10px 12px; border:1px solid #BFC8D6; border-radius:5px; font-size:14.5px; background:#fff; color:var(--ink); }
+    .field { margin-bottom:14px; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:8px; }
+    .kpi { background:var(--bg); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:6px; padding:12px 14px; }
+    .kpi-label { font-size:11.5px; text-transform:uppercase; color:var(--muted); font-weight:700; letter-spacing:.5px; }
+    .kpi-val { font-size:21px; font-weight:800; color:var(--navy); margin-top:3px; }
+    .kpi-note { font-size:12px; color:var(--muted); }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:12px; }
+    th, td { padding:9px 10px; border:1px solid var(--line); text-align:left; }
+    thead th { background:var(--navy); color:#fff; }
+    .bar-bg { height:16px; background:#E2E8F0; border-radius:8px; overflow:hidden; margin:8px 0; }
+    .bar-fill { height:100%; background:#16A34A; transition:width .25s ease; }
+    .bar-fill.warn { background:#D97706; }
+    .bar-fill.over { background:#DC2626; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; border:0; padding:10px 16px; border-radius:5px; font-weight:700; font-size:14px; cursor:pointer; text-decoration:none; }
+    .btn:hover { opacity:.92; }
+    .btn-outline { background:#fff; color:var(--navy); border:1px solid var(--navy); }
+    pre.rfq { background:#0F172A; color:#E2E8F0; padding:14px; border-radius:6px; font-size:13px; overflow-x:auto; white-space:pre-wrap; }
+    footer { background:#fff; border-top:1px solid var(--line); padding:20px; font-size:13px; color:var(--muted); }
+    footer a { color:var(--navy); font-weight:600; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Open Engineering Tool &middot; ASTM C847 / ASTM C1063 / CSI 03 11 00</div>
+    <h1>Metal Lath, 445 mm Hy-Rib &amp; 20GP/40HQ Container Loading Calculator</h1>
+    <p class="sub">Instant sheet coverage, bundle/pallet weight estimation (&plusmn;2% nominal ASTM C847), and mixed-container payload planning maintained by <strong>HUASEN</strong> (ISO 9001 Factory, Anping) &amp; <strong>AlliedMesh</strong> (Global Export Consolidation).</p>
+    <div class="nav-links">
+      <a href="https://metallathchina.com/resources/" target="_blank" rel="noopener">HUASEN Factory Submittals</a>
+      <a href="https://alliedmesh.com/resources/" target="_blank" rel="noopener">AlliedMesh Export Guides</a>
+      <a href="https://github.com/alliedmesh/astm-c847-metal-lath-specs" target="_blank" rel="noopener">GitHub CSV / JSON Repo</a>
+      <a href="https://archive.org/details/huasen-alliedmesh-metal-lath-astm-c847-cad-submittals" target="_blank" rel="noopener">Archive.org CAD PDFs</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="cov">1. Sheet Coverage &amp; Weight Calculator</button>
+    <button class="tab-btn" data-tab="cnt">2. 20GP / 40HQ Mixed-Container Estimator</button>
+    <button class="tab-btn" data-tab="pdf">3. Free CAD Submittals &amp; Spec Links</button>
+  </div>
+
+  <!-- TAB 1: COVERAGE -->
+  <section id="tab-cov" class="panel active">
+    <div class="grid2">
+      <div>
+        <div class="field">
+          <label for="sku">Product Specification</label>
+          <select id="sku">
+            <option value="dml25">Diamond Metal Lath — 2.50 lb/yd&sup2; (27&quot;&times;97&quot;, Flat/Self-Furring)</option>
+            <option value="dml34">Diamond Metal Lath — 3.40 lb/yd&sup2; (27&quot;&times;97&quot;, Flat/V-Groove)</option>
+            <option value="pbl25">Paper-Backed Diamond Lath — 2.50 lb/yd&sup2; (Grade D, 25 bdl/plt)</option>
+            <option value="pbl34">Paper-Backed Diamond Lath — 3.40 lb/yd&sup2; (Grade D, 25 bdl/plt)</option>
+            <option value="rib34">3/8&quot; High Rib Metal Lath — 3.40 lb/yd&sup2; (27&quot;&times;97&quot;, 24&quot; O.C.)</option>
+            <option value="rib40">3/8&quot; High Rib Metal Lath — 4.00 lb/yd&sup2; (27&quot;&times;97&quot;, Heavy Span)</option>
+            <option value="hyrib40">445 mm High Rib Mesh (Hy-Rib) — 0.40 mm &times; 2.5 m (Formwork)</option>
+            <option value="stucco17">17 GA Welded Stucco Wire Mesh Roll (48&quot;&times;112.5&apos;, ~450 sq ft)</option>
+          </select>
+        </div>
+        <div class="grid2" style="gap:12px;">
+          <div class="field">
+            <label for="area">Project Surface Area</label>
+            <input id="area" type="number" min="1" step="10" value="5000">
+          </div>
+          <div class="field">
+            <label for="unit">Area Unit</label>
+            <select id="unit">
+              <option value="sqft">Square Feet (sq ft)</option>
+              <option value="sqyd">Square Yards (sq yd)</option>
+              <option value="sqm">Square Meters (m&sup2;)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="waste">Lap &amp; Cutting Allowance (%)</label>
+          <input id="waste" type="number" min="0" max="30" step="1" value="10">
+        </div>
+      </div>
+
+      <div>
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi-label">Units Needed</div><div class="kpi-val" id="out-units">—</div><div class="kpi-note" id="out-unit-label">sheets</div></div>
+          <div class="kpi"><div class="kpi-label">Bundles / Rolls</div><div class="kpi-val" id="out-bundles">—</div><div class="kpi-note" id="out-bdl-note">10 sheets / bundle</div></div>
+          <div class="kpi"><div class="kpi-label">Export Pallets</div><div class="kpi-val" id="out-pallets">—</div><div class="kpi-note" id="out-plt-note">steel pallets</div></div>
+          <div class="kpi"><div class="kpi-label">Est. Total Weight</div><div class="kpi-val" id="out-weight">—</div><div class="kpi-note" id="out-weight-lb">nominal ASTM C847</div></div>
+        </div>
+        <p id="out-spec-note" style="margin-top:14px;font-size:13.5px;color:var(--muted);"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: CONTAINER -->
+  <section id="tab-cnt" class="panel">
+    <div class="grid2" style="align-items:end;margin-bottom:10px;">
+      <div class="field" style="margin:0;">
+        <label for="ctype">Container Type &amp; Target Max Payload</label>
+        <select id="ctype">
+          <option value="20gp">20&apos; GP Container (Target Max ~25,500 kg / 28 CBM)</option>
+          <option value="40hq" selected>40&apos; HQ Container (Target Max ~26,500 kg / 68 CBM)</option>
+        </select>
+      </div>
+      <div style="text-align:right;">
+        <button class="btn btn-outline" id="btn-reset" type="button">Reset Quantities</button>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Product SKU</th><th>Unit Pack</th><th>Est. Kg / Unit</th><th>Est. CBM / Unit</th><th style="width:110px;">Qty</th><th>Subtotal Kg</th></tr>
+        </thead>
+        <tbody id="cnt-rows"></tbody>
+      </table>
+    </div>
+
+    <div class="kpi-grid" style="margin-top:16px;">
+      <div class="kpi"><div class="kpi-label">Total Cargo Weight</div><div class="kpi-val" id="c-kg">0 kg</div><div class="kpi-note" id="c-kg-pct">0% of max payload</div></div>
+      <div class="kpi"><div class="kpi-label">Total Est. Volume</div><div class="kpi-val" id="c-cbm">0.0 CBM</div><div class="kpi-note" id="c-cbm-pct">0% of cubic capacity</div></div>
+      <div class="kpi"><div class="kpi-label">Status</div><div class="kpi-val" id="c-status">Ready</div><div class="kpi-note">Port: Tianjin Xingang</div></div>
+    </div>
+    <div class="bar-bg"><div id="c-bar" class="bar-fill" style="width:0%"></div></div>
+
+    <h3 style="margin:18px 0 8px;color:var(--navy);font-size:15px;">Copyable Mixed-Container RFQ Summary</h3>
+    <pre id="rfq-out" class="rfq"></pre>
+    <button class="btn" id="btn-copy" type="button">Copy RFQ Summary</button>
+    <a class="btn btn-outline" href="https://alliedmesh.com/request-a-quote/" target="_blank" rel="noopener" style="margin-left:8px;">Send to AlliedMesh / HUASEN &rarr;</a>
+  </section>
+
+  <!-- TAB 3: PDFs -->
+  <section id="tab-pdf" class="panel">
+    <h2 style="margin-top:0;color:var(--navy);font-size:20px;">Free 1-Page Vector CAD Submittals (PDF) &amp; Official Guides</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>Product Family</th><th>Standard</th><th>CAD Submittal PDF</th><th>Technical Guide / Product Page</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Diamond Metal Lath</strong> (Flat / Self-Furring / Paper-Backed)</td>
+            <td>ASTM C847</td>
+            <td><a href="https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-Diamond-Metal-Lath-Submittal.pdf" target="_blank" rel="noopener">Download PDF</a></td>
+            <td><a href="https://metallathchina.com/2-5-lb-vs-3-4-lb-diamond-metal-lath/" target="_blank" rel="noopener">2.5 lb vs. 3.4 lb Guide</a> &middot; <a href="https://alliedmesh.com/building-products/metal-lath/paper-backed-lath/" target="_blank" rel="noopener">Paper-Backed Specs</a></td>
+          </tr>
+          <tr>
+            <td><strong>3/8&quot; High Rib Metal Lath</strong> (3.4 &amp; 4.0 lb)</td>
+            <td>ASTM C847</td>
+            <td><a href="https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-3-8-High-Rib-Metal-Lath-Submittal.pdf" target="_blank" rel="noopener">Download PDF</a></td>
+            <td><a href="https://metallathchina.com/products/metal-lath/rib-lath/" target="_blank" rel="noopener">3/8&quot; Rib Lath Factory</a> &middot; <a href="https://youtu.be/QfQZJTadr00" target="_blank" rel="noopener">Factory Video</a></td>
+          </tr>
+          <tr>
+            <td><strong>445 mm High Rib Mesh (Hy-Rib)</strong> Concrete Formwork</td>
+            <td>CSI 03 11 00</td>
+            <td><a href="https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-High-Rib-Mesh-Hy-Rib-Submittal.pdf" target="_blank" rel="noopener">Download PDF</a></td>
+            <td><a href="https://alliedmesh.com/high-rib-mesh-hy-rib-sizes-construction-joint-formwork-guide/" target="_blank" rel="noopener">445 mm Sizes Guide</a> &middot; <a href="https://youtu.be/buwM31ZIofc" target="_blank" rel="noopener">Factory Video</a></td>
+          </tr>
+          <tr>
+            <td><strong>GI Corner Bead, Casing Bead &amp; Control Joint</strong></td>
+            <td>ASTM C1063</td>
+            <td><a href="https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-Corner-Bead-Control-Joint-Submittal.pdf" target="_blank" rel="noopener">Download PDF</a></td>
+            <td><a href="https://metallathchina.com/uae-middle-east-metal-lath-gi-corner-bead-supplier/" target="_blank" rel="noopener">UAE / GCC GI Bead Supply</a></td>
+          </tr>
+          <tr>
+            <td><strong>17 GA Stucco Wire Mesh, Brickforce &amp; Formwork Tie Rods</strong></td>
+            <td>ASTM A641 / BS EN 845-3</td>
+            <td><a href="https://alliedmesh.com/resources/" target="_blank" rel="noopener">AlliedMesh Resources</a></td>
+            <td><a href="https://alliedmesh.com/17-gauge-stucco-netting-wire-mesh-buyers-guide/" target="_blank" rel="noopener">17 GA Stucco Guide</a> &middot; <a href="https://alliedmesh.com/brick-mesh/" target="_blank" rel="noopener">Brickforce</a> &middot; <a href="https://alliedmesh.com/building-products/tie-rod/" target="_blank" rel="noopener">Tie Rods</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Open MIT-licensed engineering tool by <a href="https://metallathchina.com/" target="_blank" rel="noopener">HUASEN (Anping Huasen Metal Products Co., Ltd.)</a> &amp; <a href="https://alliedmesh.com/" target="_blank" rel="noopener">AlliedMesh</a> &middot; Email: <code>info@metallathchina.com</code> / <code>info@alliedmesh.com</code> &middot; WhatsApp: <code>+86 189 3281 3996</code>. All estimates are engineering planning values; verify final container stowage and project drawings prior to order confirmation.
+  </div>
+</footer>
+
+<script>
+const SKUS = {
+  dml25:    { name:'Diamond Metal Lath 2.50 lb/yd² (27"×97")', unitSqYd:2.0, perBdl:10, bdlPerPlt:50, kgPerUnit:2.27, unitLabel:'sheets', bdlLabel:'10-sheet bundles (20 sq yd)', note:'Standard ASTM C847 16" O.C. vertical stucco walls. ±2% batch-weighed at HUASEN factory.' },
+  dml34:    { name:'Diamond Metal Lath 3.40 lb/yd² (27"×97")', unitSqYd:2.0, perBdl:10, bdlPerPlt:50, kgPerUnit:3.08, unitLabel:'sheets', bdlLabel:'10-sheet bundles (20 sq yd)', note:'Heavy-duty ASTM C847 commercial stucco, stone veneer & 16" O.C. ceilings.' },
+  pbl25:    { name:'Paper-Backed Diamond Lath 2.50 lb (Grade D)', unitSqYd:2.0, perBdl:10, bdlPerPlt:25, kgPerUnit:2.48, unitLabel:'sheets', bdlLabel:'10-sheet bundles (25 bdl/pallet)', note:'Self-furring 1/4" dimples + Grade D paper (3" lap). 25 bundles/pallet to protect paper.' },
+  pbl34:    { name:'Paper-Backed Diamond Lath 3.40 lb (Grade D)', unitSqYd:2.0, perBdl:10, bdlPerPlt:25, kgPerUnit:3.30, unitLabel:'sheets', bdlLabel:'10-sheet bundles (25 bdl/pallet)', note:'Heavy-duty Grade D paper-backed self-furring lath for exterior stone veneer & stucco.' },
+  rib34:    { name:'3/8" High Rib Metal Lath 3.40 lb/yd² (27"×97")', unitSqYd:2.0, perBdl:10, bdlPerPlt:50, kgPerUnit:3.08, unitLabel:'sheets', bdlLabel:'10-sheet bundles (nested ribs)', note:'7-rib 3/8" (9.5 mm) profile spanning up to 24" O.C. on ceilings, soffits & stucco walls.' },
+  rib40:    { name:'3/8" High Rib Metal Lath 4.00 lb/yd² (27"×97")', unitSqYd:2.0, perBdl:10, bdlPerPlt:50, kgPerUnit:3.63, unitLabel:'sheets', bdlLabel:'10-sheet bundles (nested ribs)', note:'Heavy-span 4.0 lb/yd² 3/8" high rib lath for wet concrete slab centering & heavy ceilings.' },
+  hyrib40:  { name:'445 mm High Rib Mesh (Hy-Rib, 0.40 mm × 2.5 m)', unitSqYd:1.33, perBdl:10, bdlPerPlt:50, kgPerUnit:3.55, unitLabel:'sheets', bdlLabel:'10-sheet bundles (500 sh/pallet)', note:'Permanent leave-in-place concrete construction joint formwork (21 mm rib, 75 mm pitch).' },
+  stucco17: { name:'17 GA Welded Stucco Wire Mesh Roll (48"×112.5\')', unitSqYd:50.0, perBdl:1, bdlPerPlt:20, kgPerUnit:20.5, unitLabel:'rolls', bdlLabel:'individual rolls (~450 sq ft)', note:'ASTM A641 / C1063 17 gauge galvanized self-furring stucco wire mesh rolls.' }
+};
+
+function calcCov() {
+  const s = SKUS[document.getElementById('sku').value];
+  const raw = Math.max(0, parseFloat(document.getElementById('area').value) || 0);
+  const unit = document.getElementById('unit').value;
+  const waste = Math.max(0, parseFloat(document.getElementById('waste').value) || 0) / 100;
+  let sqyd = raw;
+  if (unit === 'sqft') sqyd = raw / 9.0;
+  else if (unit === 'sqm') sqyd = raw * 1.19599;
+  const grossSqYd = sqyd * (1 + waste);
+  const units = Math.ceil(grossSqYd / s.unitSqYd);
+  const bundles = Math.ceil(units / s.perBdl);
+  const pallets = (bundles / s.bdlPerPlt).toFixed(2);
+  const kg = Math.round(units * s.kgPerUnit);
+  const lb = Math.round(kg * 2.20462);
+  document.getElementById('out-units').textContent = units.toLocaleString();
+  document.getElementById('out-unit-label').textContent = s.unitLabel;
+  document.getElementById('out-bundles').textContent = bundles.toLocaleString();
+  document.getElementById('out-bdl-note').textContent = s.bdlLabel;
+  document.getElementById('out-pallets').textContent = pallets;
+  document.getElementById('out-weight').textContent = kg.toLocaleString() + ' kg';
+  document.getElementById('out-weight-lb').textContent = '≈ ' + lb.toLocaleString() + ' lb';
+  document.getElementById('out-spec-note').textContent = s.note + ' (Gross area incl. ' + Math.round(waste*100) + '% lap allowance: ' + Math.round(grossSqYd).toLocaleString() + ' sq yd / ' + Math.round(grossSqYd / 1.19599).toLocaleString() + ' m².)';
+}
+['sku','area','unit','waste'].forEach(id => document.getElementById(id).addEventListener('input', calcCov));
+calcCov();
+
+const CNT_ITEMS = [
+  { id:'dml25', name:'Diamond Metal Lath 2.5 lb (50 bdl/plt)', pack:'Steel Pallet', kg:1134, cbm:1.35, def:6 },
+  { id:'dml34', name:'Diamond Metal Lath 3.4 lb (50 bdl/plt)', pack:'Steel Pallet', kg:1542, cbm:1.40, def:4 },
+  { id:'pbl',   name:'Paper-Backed Diamond Lath 2.5 lb (25 bdl/plt)', pack:'Steel Pallet', kg:620, cbm:1.45, def:4 },
+  { id:'rib34', name:'3/8" High Rib Metal Lath 3.4 lb (25 bdl/plt)', pack:'Steel Pallet', kg:780, cbm:1.30, def:4 },
+  { id:'hyrib', name:'445 mm Hy-Rib Formwork 0.40 mm (500 sh/plt)', pack:'Steel Pallet', kg:1550, cbm:1.65, def:2 },
+  { id:'st17',  name:'17 GA Stucco Wire Mesh Rolls (48"×112.5\')', pack:'Roll', kg:20.5, cbm:0.06, def:150 },
+  { id:'cb',    name:'GI Corner Bead / Control Joint (50 pcs/ctn)', pack:'Carton', kg:15, cbm:0.035, def:80 },
+  { id:'bf',    name:'Brickforce / Brick Mesh Rolls (100m roll)', pack:'Roll', kg:10, cbm:0.025, def:60 },
+  { id:'tr',    name:'15/17 mm Formwork Tie Rods + Wing Nuts (1 MT lot)', pack:'Bundle+Crate', kg:1000, cbm:0.45, def:1 }
+];
+
+const tbody = document.getElementById('cnt-rows');
+CNT_ITEMS.forEach((it, idx) => {
+  const tr = document.createElement('tr');
+  tr.innerHTML = '<td><strong>' + it.name + '</strong></td><td>' + it.pack + '</td><td>' + it.kg + '</td><td>' + it.cbm + '</td>'
+    + '<td><input type="number" min="0" step="1" value="' + it.def + '" data-idx="' + idx + '" class="cqty" style="padding:6px 8px;"></td>'
+    + '<td id="sub-' + idx + '">0</td>';
+  tbody.appendChild(tr);
+});
+
+function calcCnt() {
+  const type = document.getElementById('ctype').value;
+  const maxKg = type === '20gp' ? 25500 : 26500;
+  const maxCbm = type === '20gp' ? 28.0 : 68.0;
+  let totKg = 0, totCbm = 0, lines = [];
+  document.querySelectorAll('.cqty').forEach(inp => {
+    const it = CNT_ITEMS[+inp.dataset.idx];
+    const q = Math.max(0, parseInt(inp.value, 10) || 0);
+    const skg = Math.round(q * it.kg);
+    document.getElementById('sub-' + inp.dataset.idx).textContent = skg.toLocaleString();
+    totKg += skg;
+    totCbm += q * it.cbm;
+    if (q > 0) lines.push('- ' + it.name + ': ' + q + ' ' + it.pack + '(s) (~' + skg.toLocaleString() + ' kg)');
+  });
+  const kgPct = (totKg / maxKg) * 100;
+  const cbmPct = (totCbm / maxCbm) * 100;
+  const peakPct = Math.max(kgPct, cbmPct);
+  document.getElementById('c-kg').textContent = totKg.toLocaleString() + ' kg';
+  document.getElementById('c-kg-pct').textContent = kgPct.toFixed(1) + '% of ' + maxKg.toLocaleString() + ' kg target';
+  document.getElementById('c-cbm').textContent = totCbm.toFixed(1) + ' CBM';
+  document.getElementById('c-cbm-pct').textContent = cbmPct.toFixed(1) + '% of ' + maxCbm + ' CBM usable';
+  const bar = document.getElementById('c-bar');
+  bar.style.width = Math.min(100, peakPct).toFixed(1) + '%';
+  bar.className = 'bar-fill' + (peakPct > 100 ? ' over' : peakPct > 88 ? ' warn' : '');
+  document.getElementById('c-status').textContent = peakPct > 100 ? 'Over Limit' : peakPct > 85 ? 'Optimal Load' : 'Room Available';
+  document.getElementById('rfq-out').textContent = 'Container Type: ' + (type === '20gp' ? "20' GP" : "40' HQ") + ' (FOB Tianjin / CIF Quote Request)\n'
+    + (lines.length ? lines.join('\n') : '(No items selected)')
+    + '\nTotal Est. Weight: ' + totKg.toLocaleString() + ' kg | Est. Volume: ' + totCbm.toFixed(1) + ' CBM\n'
+    + 'Send to: info@alliedmesh.com / info@metallathchina.com | WhatsApp: +86 189 3281 3996';
+}
+document.querySelectorAll('.cqty').forEach(el => el.addEventListener('input', calcCnt));
+document.getElementById('ctype').addEventListener('change', calcCnt);
+document.getElementById('btn-reset').addEventListener('click', () => { document.querySelectorAll('.cqty').forEach(el => el.value = 0); calcCnt(); });
+document.getElementById('btn-copy').addEventListener('click', () => {
+  navigator.clipboard.writeText(document.getElementById('rfq-out').textContent).then(() => {
+    const b = document.getElementById('btn-copy'); b.textContent = 'Copied!'; setTimeout(() => b.textContent = 'Copy RFQ Summary', 1500);
+  });
+});
+calcCnt();
+
+document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.getElementById('tab-' + b.dataset.tab).classList.add('active');
+}));
+</script>
+</body>
+</html>
