@@ -19,7 +19,7 @@ Maintained by **HUASEN** ([Anping Huasen Metal Products Co., Ltd.](https://metal
 |---|---|---|---|
 | **Diamond Expanded Metal Lath** | ASTM C847 | 1.75 / 2.50 / 3.40 lb/yd², Flat, Dimpled, V-Groove & Grade D Paper-Backed | [Download Diamond Metal Lath PDF](https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-Diamond-Metal-Lath-Submittal.pdf) |
 | **3/8" High Rib Metal Lath** | ASTM C847 | 3.40 & 4.00 lb/yd², 27" × 96"/97", 16"–24" O.C. spans | [Download 3/8" High Rib Lath PDF](https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-3-8-High-Rib-Metal-Lath-Submittal.pdf) |
-| **445 mm High Rib Mesh (Hy-Rib)** | CSI 03 11 00 / Stop-End | 445 mm × 2.0–3.0 m, 0.30–0.50 mm, 21 mm rib, concrete construction joints | [Download Hy-Rib Formwork PDF](https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-High-Rib-Mesh-Hy-Rib-Submittal.pdf) |
+| **445 mm High Rib Mesh (Hy-Rib)** | CSI 03 11 00 / Stop-End | 445 mm × 2.0–3.0 m, 0.15–0.45 mm, 5–10 mm rib, concrete construction joints | [Download Hy-Rib Formwork PDF](https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-High-Rib-Mesh-Hy-Rib-Submittal.pdf) |
 | **GI Corner Bead, Casing Bead & Control Joint** | ASTM C1063 / C847 | Expanded Wing Corner Bead, J-Bead, Control Joint No. 093 (GI / SS304 / SS316 / PVC) | [Download Corner Bead & Control Joint PDF](https://metallathchina.com/wp-content/uploads/datasheets/HUASEN-Corner-Bead-Control-Joint-Submittal.pdf) |
 
 ---
@@ -37,7 +37,7 @@ Maintained by **HUASEN** ([Anping Huasen Metal Products Co., Ltd.](https://metal
 ### B. 445 mm High Rib Mesh (Hy-Rib) & Concrete Formwork Systems (AlliedMesh Export Specs)
 | Product | Standard Dimensions | Steel Gauge / Load | Primary Civil Application | Official Spec |
 |---|---|---|---|---|
-| **High Rib Mesh (Hy-Rib)** | 445 mm × 2.0 / 2.2 / 2.5 / 3.0 m (21 mm rib, 75 mm pitch) | 0.30 / 0.35 / 0.40 / 0.45 / 0.50 mm (Z180/Z275 or 304 SS) | Leave-in-place concrete construction joint formwork (Expamet Hy-Rib style) | [High Rib Mesh for Construction Joint](https://alliedmesh.com/building-products/high-rib-mesh/) |
+| **High Rib Mesh (Hy-Rib)** | 445 mm × 2.0 / 2.2 / 2.5 / 3.0 m (5–10 mm rib, 75 mm pitch) | 0.30 / 0.35 / 0.40 / 0.45 / 0.50 mm (Z180/Z275 or 304 SS) | Leave-in-place concrete construction joint formwork (Expamet Hy-Rib style) | [High Rib Mesh for Construction Joint](https://alliedmesh.com/building-products/high-rib-mesh/) |
 | **Formwork Tie Rod System** | 15/17 mm dia × 1.0–6.0 m + wing nuts, water stops, anchor plates | 90 kN – 190 kN high-tensile DYWIDAG thread | Concrete wall & column formwork panel tying | [Formwork Tie Rod Supplier](https://alliedmesh.com/building-products/tie-rod/) |
 | **Brickforce / Brick Mesh** | 65 / 100 / 150 / 175 / 225 mm widths × 10–100 m rolls | BS EN 845-3 galvanized & 304 stainless steel | Masonry & blockwork bed-joint crack control (UK / UAE) | [Brickforce Mesh Supplier](https://alliedmesh.com/brick-mesh/) |
 | **Stucco Wire Mesh Rolls & Sheets** | 48"×112.5' / 54"×100' rolls (~450 sq ft); 28"×100" paper sheets | 16 GA (1.59 mm) / 17 GA (1.40 mm) / 18 GA (1.20 mm) | Three-coat exterior stucco & stone veneer (ASTM A641 / C1063) | [Stucco Mesh Suppliers (16/17/18 GA)](https://alliedmesh.com/building-products/stucco-mesh/) |
