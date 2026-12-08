@@ -1,5 +1,5 @@
 {
-  "schema_version": "2026-12-03",
+  "schema_version": "2026-12-04",
   "maintainers": {
     "factory": {
       "name": "Anping Huasen Metal Products Co., Ltd. (HUASEN)",
@@ -100,8 +100,8 @@
       "standard": "CSI 03 11 00 / Stop-End",
       "size_imperial": "17.5\" x 78.7\"-118.1\"",
       "size_metric": "445 x 2000-3000 mm",
-      "nominal_weight_or_gauge": "0.30 / 0.40 / 0.50 mm steel",
-      "rib_or_furring_mm": "21.0 (75mm pitch)",
+      "nominal_weight_or_gauge": "0.15 / 0.30 / 0.35 / 0.40 / 0.45 mm steel",
+      "rib_or_furring_mm": "5-10 (custom 5-20mm)",
       "application": "Leave-in-place concrete construction joints",
       "coating_options": "Z180 / Z275 Galvanized / 304 SS",
       "official_spec_url": "https://alliedmesh.com/building-products/high-rib-mesh/"
